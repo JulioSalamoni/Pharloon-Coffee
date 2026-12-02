@@ -309,3 +309,12 @@ body{
     left: 0;
     z-index: -10;
 }
+
+/* ------------------------------ FORMATAÇÃO PARA A PÁGINA CARDÁPIO -------------------------------------------------------------- */
+#cardapio{
+    height: 20vh;
+    background-image: url("../img/flowery.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: 0 -100px;
+}
