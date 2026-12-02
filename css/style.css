@@ -1,0 +1,311 @@
+/* Carregar as fontes do projeto */
+@font-face {
+    font-family: "Fonte_Legal";
+    src: url("../fonts/zai.ttf");
+    font-weight: normal; /*Se vai ficar negrito ou não*/
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Fonte_Bacana";
+    src: url("../fonts/dynalight.ttf");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+/* Retirar todas as margens dé todos os elementos html */
+*{
+    margin:0; /* Remover todas as margens externas */
+    padding:0; /*Remover todas as margens internas */
+    box-sizing: border-box;
+}
+
+
+
+/* ----------------------------------------------------------------------------------------- */
+
+header {
+    background-color: rgb(235, 224, 175);
+    height: 80vh;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+header video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+header h1,
+header img,
+header nav {
+    position: relative;
+    z-index: 1;
+}
+
+
+h1{
+    /* display(exibição) none(nenhum) | nada */
+    display: none;
+}
+
+
+header img{
+    width: 250px;
+    height: 250px;
+}
+
+
+nav ul{
+    list-style: none;
+    /* Deixar o conteúdo flexível */
+    display: flex;
+    justify-content: center;
+}
+
+
+nav ul li{
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+
+nav ul li a{
+    font-size: 20pt;/*Pt(pontos, unidades de medidas igual ao Word*/
+    font-family: "Fonte_Legal";
+    text-decoration: none;
+    color:rgb(255, 255, 255);
+    transition: ease 1s; /*Efeito de transição em um 1 segundo*/
+}
+
+/* Vamos aplicar um efeito de passagem de ponteiro de mouse sobre o link */
+nav ul li a:hover{
+    color:rgb(248, 202, 103)
+}
+ 
+
+
+#slogan{
+    margin-top: 130px;
+}
+#slogan p{
+    font-family:"Fonte_Bacana";
+    font-size:40pt;
+    text-align: left;
+    padding-left: 600px;
+    color: rgb(255, 255, 255)
+}
+#slogan h2{
+    font-family:"Fonte_Legal";
+    font-size:50pt;
+    text-transform: uppercase; /*Colocar em letras maiúsculas*/
+    text-align: left;
+    padding-left: 600px;
+    letter-spacing: 10px;
+    color:rgba(255, 255, 255, 0.753)
+}
+
+
+/* ---------------------------------------------------------------------- */
+
+main{
+    background-color: rgb(236, 205, 138);
+}
+
+main h3{
+    font-family:"Fonte_Legal";
+    font-size: 50pt;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px
+}
+ 
+#cardapio-home{
+    display:flex;
+    justify-content: center;
+}
+#cardapio-home div{
+    width: 400px;
+    height: 450px;
+    margin: 20px;
+    text-align: center;
+    font-family:"Fonte_Bacana";
+    font-size: 30pt;
+    font-weight: bold;
+    color: black;
+    opacity: 0.8;
+    transition: ease 1s;
+}
+#cardapio-home div:hover{
+    opacity:1;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+ 
+#cardapio-home div img{
+    width: 100%;
+    height: 350px;
+}
+ 
+
+/* ---------------------------------------------------------------------------------------------------- */
+
+
+footer{
+    background-color: rgb(231, 207, 156);
+}
+
+#rodape {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    font-family: Arial;
+    font-size: 12pt;
+    line-height: 30px;
+}
+
+#rodape > div:not(#mapa) {
+    width: 400px;
+    margin: 30px;
+}
+
+#mapa {
+    width: 100%;
+    margin: 0;
+}
+
+#mapa iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border: 0;
+}
+
+#rodape a img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    vertical-align: middle;
+}
+
+
+
+/* --------------------------------FORMATAÇÃO PARA A PÁGINA SOBRE---------------------------------------- */
+
+#sobre{
+    background-image: url("../img/citadel.png");
+    background-size: 100%; /* Largura do plano de fundo*/
+    background-repeat: no-repeat; /* Não repetir a imagem de fundo*/
+    background-position: 0px -350px;
+    height: 35vh; /* Altura do header*/
+}
+
+
+#historia{
+    background-color: white;
+    display: flex; /* Coloca as divs internas uma ao lado da outra*/
+    padding-top: 30px; 
+    padding-bottom: 30px;
+    justify-content: center;
+}
+
+
+#historia div{
+    width: 300px;
+    margin: 5px;
+}
+
+#historia div img{
+    width: 100%
+}
+
+#historia div h4{
+    font-family: "Fonte_Bacana";
+    font-size: 15pt;
+}
+
+#historia div h2{
+    font-family: "Fonte_Legal";
+    font-size: 15pt;
+}
+
+#historia div h6{
+    font-family: "Times New Roman";
+    line-height: 14px;
+}
+
+body{
+    background-image: url("../img/Citadel2.png");
+    background-attachment: fixed; /* fixar a imagem no fundo*/
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+#nossa{
+    width: 400px;
+    padding: 40px;
+    border: 6px solid rgb(240, 232, 161);
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    text-align: center;
+    color: white;
+}
+
+#nossa h2{
+    font-family: "Fonte_Legal";
+    font-size: 12pt;
+    line-height: 25px;
+}
+
+#mvv{
+    display: flex;
+    justify-content: center;
+}
+
+#mvv div{
+    width: 300px;
+    height: 300px;
+    background-color: rgb(247, 237, 155);
+    padding: 30px;
+    margin: 50px;
+    /* Aplicar efeito de sombra na div. O comando é
+    box-shadow e os valores são:
+    1 - posição X da sombra
+    2 - posição Y da sombra
+    3 - efeito de esfumaçado da sombra
+    4 - cor da sombra */
+    box-shadow: 0px 0px 10px rgb(212, 221, 132);
+    font-family: "Times New Roman";
+    line-height: 25px;
+}
+
+#mvv h4{
+    font-family: "Fonte_Legal";
+    font-size: 15pt;
+    font-weight: bold;
+}
+
+#mvv div:nth-child(even){
+    background-color: rgb(255, 255, 194);
+}
+
+#rodape-main{
+    background-color: white;
+    height: 200px;
+    position: absolute;
+    width: 100%;
+    top:1360px;
+    left: 0;
+    z-index: -10;
+}
