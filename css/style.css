@@ -118,7 +118,7 @@ nav ul li a:hover{
 /* ---------------------------------------------------------------------- */
 
 main{
-    background-color: rgb(236, 205, 138);
+    background-color: rgb(233, 203, 139);
 }
 
 main h3{
@@ -161,7 +161,7 @@ main h3{
 
 
 footer{
-    background-color: rgb(231, 207, 156);
+    background-color: rgb(245, 209, 131);
 }
 
 #rodape {
@@ -317,4 +317,222 @@ body{
     background-repeat: no-repeat;
     background-size: 100%;
     background-position: 0 -100px;
+}
+
+#main-cardapio{
+    background-color: white;
+    margin-bottom: 400px;
+    padding: 50px;
+
+}
+
+#main-cardapio h2{
+    font-family: "Fonte_Legal";
+    font-size: 40pt;
+    text-align: center;
+}
+
+#main-cardapio h3{
+    font-family: "Fonte_Bacana";
+    font-size: 50pt;
+    text-align: center;
+}
+/* ------------------ CAFES ---------------------- */
+#cafes{
+    background-color: rgb(228, 207, 168);
+    padding: 50px;
+    margin: 400px;
+}
+#cafes h2{
+    font-family: "Fonte_Legal";
+    font-size: 40pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#cafes #linha{
+    display: flex;
+    width: 50vw;
+    /* Alinhas a caixa da linha ao centro*/
+    margin-left: auto;
+    margin-right: auto;
+    /* Quebrar a linha */
+    flex-wrap: wrap;
+}
+
+#cafes #linha div{
+    width: 30%;
+    background-color: wheat;
+    box-shadow: 0px 0px 0px silver;
+    margin: 10px;
+    padding-bottom: 10px;
+}
+
+#cafes #linha div img{
+    width: 100%;
+    height: 213px;
+}
+
+#cafes #linha div h3{
+    font-size:30pt;
+    font-family: "Fonte_Bacana";
+    font-weight: normal;
+    margin-bottom: 0px;
+}
+
+#cafes #linha div h4{
+    font-family: "Fonte_Legal";
+    font-size: 15pt;
+    text-align: center;
+    margin-top: -28px;
+}
+/* ---------- LANCHES ----------------------- */
+#lanches{
+    background-color: rgb(228, 207, 168);
+    padding: 50px;
+    margin: 400px;
+}
+#lanches h2{
+    font-family: "Fonte_Legal";
+    font-size: 40pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#lanches #linha{
+    display: flex;
+    width: 50vw;
+    /* Alinhas a caixa da linha ao centro*/
+    margin-left: auto;
+    margin-right: auto;
+    /* Quebrar a linha */
+    flex-wrap: wrap;
+}
+
+#lanches #linha div{
+    width: 30%;
+    background-color: wheat;
+    box-shadow: 0px 0px 0px silver;
+    margin: 10px;
+    padding-bottom: 10px;
+}
+
+#lanches #linha div img{
+    width: 100%;
+    height: 213px;
+}
+
+#lanches #linha div h3{
+    font-size:30pt;
+    font-family: "Fonte_Bacana";
+    font-weight: normal;
+    margin-bottom: 0px;
+}
+
+#lanches #linha div h4{
+    font-family: "Fonte_Legal";
+    font-size: 15pt;
+    text-align: center;
+    margin-top: -28px;
+}
+
+/* -------------- DOCES ------------- */
+#doces{
+    background-color: rgb(228, 207, 168);
+    padding: 50px;
+    margin: 400px;
+}
+#doces h2{
+    font-family: "Fonte_Legal";
+    font-size: 40pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#doces #linha{
+    display: flex;
+    width: 50vw;
+    /* Alinhas a caixa da linha ao centro*/
+    margin-left: auto;
+    margin-right: auto;
+    /* Quebrar a linha */
+    flex-wrap: wrap;
+}
+
+#doces #linha div{
+    width: 30%;
+    background-color: wheat;
+    box-shadow: 0px 0px 0px silver;
+    margin: 10px;
+    padding-bottom: 10px;
+}
+
+#doces #linha div img{
+    width: 100%;
+    height: 213px;
+}
+
+#doces #linha div h3{
+    font-size:30pt;
+    font-family: "Fonte_Bacana";
+    font-weight: normal;
+    margin-bottom: 0px;
+}
+
+#doces #linha div h4{
+    font-family: "Fonte_Legal";
+    font-size: 15pt;
+    text-align: center;
+    margin-top: -28px;
+}
+
+/* ------- BEBIDAS ------------ */
+
+#bebidas{
+    background-color: rgb(228, 207, 168);
+    padding: 50px;
+    margin: 400px;
+}
+#bebidas h2{
+    font-family: "Fonte_Legal";
+    font-size: 40pt;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#bebidas #linha{
+    display: flex;
+    width: 50vw;
+    /* Alinhas a caixa da linha ao centro*/
+    margin-left: auto;
+    margin-right: auto;
+    /* Quebrar a linha */
+    flex-wrap: wrap;
+}
+
+#bebidas #linha div{
+    width: 30%;
+    background-color: wheat;
+    box-shadow: 0px 0px 0px silver;
+    margin: 10px;
+    padding-bottom: 10px;
+}
+
+#bebidas #linha div img{
+    width: 100%;
+    height: 213px;
+}
+
+#bebidas #linha div h3{
+    font-size:30pt;
+    font-family: "Fonte_Bacana";
+    font-weight: normal;
+    margin-bottom: 0px;
+}
+
+#bebidas #linha div h4{
+    font-family: "Fonte_Legal";
+    font-size: 15pt;
+    text-align: center;
+    margin-top: -28px;
 }
